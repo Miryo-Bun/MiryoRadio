@@ -15,18 +15,44 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0.0"
+
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
-    buildFeatures { compose = true }
+    signingConfigs {
+        create("release") {
+            storeFile = file(
+                "${System.getProperty("user.home")}/.android/miryonotes-release.jks"
+            )
+            storePassword = System.getenv("MIRYONOTES_STORE_PASSWORD") ?: ""
+            keyAlias = "miryonotes"
+            keyPassword = System.getenv("MIRYONOTES_KEY_PASSWORD") ?: ""
+        }
+    }
+
+    buildTypes {
+        getByName("release") {
+            signingConfig = signingConfigs.getByName("release")
+        }
+    }
+
+    buildFeatures {
+        compose = true
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
 }
 
-kotlin { jvmToolchain(17) }
-ksp { arg("room.schemaLocation", "$projectDir/schemas") }
+kotlin {
+    jvmToolchain(17)
+}
+
+ksp {
+    arg("room.schemaLocation", "$projectDir/schemas")
+}
 
 dependencies {
     implementation(platform("androidx.compose:compose-bom:2025.05.01"))
