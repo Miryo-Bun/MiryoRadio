@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">MiryoRadio</string>
+    <string name="import_md">Импортировать MD</string>
+    <string name="importing">Импорт…</string>
+    <string name="stations">Радиостанции</string>
+    <string name="empty_title">Радиостанций пока нет</string>
+    <string name="empty_description">Импортируйте MD-файл, чтобы добавить радиостанции</string>
+    <string name="now_playing">Сейчас играет</string>
+    <string name="no_station_selected">Станция не выбрана</string>
+    <string name="play">Воспроизвести</string>
+    <string name="pause">Пауза</string>
+    <string name="stop">Остановить</string>
+    <string name="previous">Предыдущая станция</string>
+    <string name="next">Следующая станция</string>
+    <string name="retry">Подключиться повторно</string>
+    <string name="delete_station">Удалить станцию</string>
+    <string name="delete_title">Удалить радиостанцию?</string>
+    <string name="delete_station_prompt">«%1$s» будет удалена из библиотеки.</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="invalid_file_extension">Выберите файл с расширением .md</string>
+    <string name="import_result">Добавлено: %1$d. Пропущено: %2$d. Ошибок: %3$d.</string>
+    <string name="import_failed">Не удалось импортировать файл. Проверьте, что он доступен и сохранён в UTF-8.</string>
+    <string name="delete_failed">Не удалось удалить радиостанцию.</string>
+    <string name="buffering">Подключение к потоку…</string>
+    <string name="playing">Воспроизведение</string>
+    <string name="paused">Пауза</string>
+    <string name="stream_error">Поток недоступен или не поддерживается</string>
+    <string name="stream_ended">Поток завершился</string>
+    <string name="player_retry">Переподключить плеер</string>
+    <string name="playback_channel">Воспроизведение радио</string>
+</resources>
